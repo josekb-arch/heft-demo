@@ -57,7 +57,7 @@ html.anim .shrink{display:block;height:180vh;position:relative;background:#fff}
 /* STATEMENT */
 .statement{background:#fff;padding:12vh 0 16vh;overflow:hidden}
 .kicker{text-align:center;font-size:15px;font-weight:500;margin-bottom:9vh}
-.fill-line{position:relative;font-family:var(--disp);font-weight:900;font-stretch:125%;font-variation-settings:"wdth" 125;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;font-size:8.1vw;white-space:nowrap;text-align:center;color:var(--k)}
+.fill-line{position:relative;font-family:var(--disp);font-weight:900;font-stretch:125%;font-variation-settings:"wdth" 125;text-transform:uppercase;letter-spacing:-.03em;line-height:.95;font-size:6.4vw;white-space:nowrap;text-align:center;color:var(--k)}
 html.anim .fill-line{color:var(--g)}
 .fill-line::after{content:attr(data-text);position:absolute;inset:0;color:var(--k);clip-path:inset(0 100% 0 0);display:none}
 html.anim .fill-line::after{display:block;clip-path:inset(0 calc(100% - var(--p,0%)) 0 0)}
